@@ -38,9 +38,15 @@
 // Console.WriteLine($"Исходная строка: {text3}");
 // Console.WriteLine($"Восстановление: {restored}");
 
-int number2 = 123456789;
-byte[] bytes2 = BitConverter.GetBytes(number2);
-int restored2 = BitConverter.ToInt32(bytes2, 0);
-Console.WriteLine($"Исходное число: {number2}");
-Console.WriteLine($"Восстановление: {restored2}");
-Console.WriteLine($"Байты: {BitConverter.ToString(bytes2)}");
+// int number2 = 123456789;
+// byte[] bytes2 = BitConverter.GetBytes(number2);
+// int restored2 = BitConverter.ToInt32(bytes2, 0);
+// Console.WriteLine($"Исходное число: {number2}");
+// Console.WriteLine($"Восстановление: {restored2}");
+// Console.WriteLine($"Байты: {BitConverter.ToString(bytes2)}");
+
+using System.Text;
+
+byte[] data = { 0x41, 0x42, 0x43 };
+Console.WriteLine($"Байты: {BitConverter.ToString(data)}");
+Console.WriteLine($"Как текст UTF-8 {Encoding.UTF8.GetString(data)}");
